@@ -1,0 +1,55 @@
+ColdSpot Non-Commercial Attribution License v1.0
+Copyright (c) 2026 opsecblueberry (https://github.com/opsecblueberry/ColdSpot)
+
+All rights reserved, subject to the permissions and conditions below.
+
+1. PERMITTED NON-COMMERCIAL USE
+   Permission is hereby granted, free of charge, to any individual, community,
+   or non-commercial organization to obtain, run, study, modify, and
+   redistribute this software and its associated documentation ("the Software")
+   strictly for Non-Commercial Purposes (such as personal use, educational
+   research, DFIR analysis, and non-commercial community server moderation),
+   provided that ALL conditions in Sections 2, 3, and 4 are strictly met.
+
+2. PROHIBITION OF COMMERCIAL USE
+   You may NOT sell, rent, lease, sublicense, bundle inside a paid product or
+   subscription service, place behind a paywall, or otherwise exploit the
+   Software (or any derivative work thereof) for direct or indirect commercial
+   gain without prior written commercial licensing permission from the
+   copyright holder.
+
+   Using the Software on a commercial website, anti-cheat platform, or "Free
+   Tools" directory operated by a commercial entity to attract traffic, leads,
+   or paying customers is prohibited UNLESS every condition of Section 3 is
+   fully satisfied AND the Software is offered completely free of charge with
+   no paywall, account lock, or monetization wrapper.
+
+3. MANDATORY ATTRIBUTION & NO REBRANDING
+   Any redistribution, mirroring, packaging, or listing of the Software (binary
+   or source) on third-party websites, platforms, Discord servers, or tool
+   directories MUST:
+   a) Preserve the original name "ColdSpot" without rebranding, renaming, or
+      presenting the Software as a proprietary or first-party tool of another
+      person, team, or company;
+   b) Preserve all copyright notices, this LICENSE file, and console/source
+      attribution notices intact;
+   c) Display clear, visible credit to the original author AND a direct,
+      clickable link to the official GitHub repository
+      (https://github.com/opsecblueberry/ColdSpot) directly on the
+      page, listing, or download screen where the Software is shared.
+
+4. DERIVATIVE WORKS
+   Modified versions or forks for non-commercial purposes must clearly state
+   that they are modified derivatives of ColdSpot, retain this exact license,
+   and link back to the original repository.
+
+5. TERMINATION
+   Any violation of the terms of this license automatically terminates your
+   rights under it.
+
+6. DISCLAIMER OF WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+   LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
